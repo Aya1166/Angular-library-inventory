@@ -1,4 +1,21 @@
-# LibraryInventory
+# Library Inventory App
+
+Angular + Firebase project for managing a personal library.
+
+## Features
+- Add books
+- List books in real-time (Firestore)
+- Delete books
+- Update status (neuf/usé)
+- Authentication (login/register)
+
+## Tech Stack
+- Angular 21 (standalone)
+- Firebase (Firestore + Auth)
+- TypeScript
+
+---
+
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.5.
 
