@@ -1,0 +1,19 @@
+<h2>📚 Liste des livres</h2>
+
+<div class="grid">
+  <div class="card" *ngFor="let book of books$ | async">
+
+    <h3>{{ book.titre }}</h3>
+    <p>👤 {{ book.auteur }}</p>
+    <p>🔢 {{ book.isbn }}</p>
+    <p>📦 {{ book.etat }}</p>
+
+    <p *ngIf="book.possesseur">
+      📌 {{ book.possesseur }}
+    </p>
+
+    <button (click)="toggleEtat(book)">🔁</button>
+    <button (click)="deleteBook(book.id!)">🗑</button>
+
+  </div>
+</div>
